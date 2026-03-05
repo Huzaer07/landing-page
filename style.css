@@ -1,0 +1,144 @@
+body{
+    background-color: black;
+}
+.content{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+
+}
+.logo{
+    margin-left: 20px;
+    margin-top:30px;
+    height:100px;
+    width:100px;
+    margin-bottom:60px;
+  
+    
+}
+/* .hikaru{
+    margin-left: 150px;
+    
+} */
+
+.topContainer{
+    background-color: #1F2937;
+    font-style:Roboto;
+    padding:20px;
+   
+}
+.header{
+    margin-left:200px;
+    color: #F9FAF8;
+    font-size: 24px;
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+ul{
+    gap:30px;
+    margin-right: 200px;
+    list-style-type: none;
+    display:flex;
+   
+}
+a{
+    font-size: 18px;
+    color:#e5e7eb;
+    text-decoration: none;
+}
+.maintittle{
+    font-size:48px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
+
+button{
+    padding:12px;
+    background-color:#3882F6;
+    border:2px solid#3882F6;
+    border-radius:16px;
+    
+}
+
+
+
+
+.secondContainer{
+  background-color: #F9FAF8;
+  padding:40px;
+  text-align: center;
+  font-size:24px;
+  
+}
+  
+h3{
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+   
+}
+.imgtext{
+    display:flex;
+    justify-content: center;
+    gap:52px;
+    
+}
+.text{
+    display: flex;
+    
+}
+img{
+    width:200px;
+    height:200px;
+    object-fit:fill;
+    border:3px solid grey;
+    border-radius: 12px;
+}
+
+.thirdContainer{
+    background-color: #e5e7eb;
+    padding:60px;
+}
+.quote{
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 300;
+}
+.finalcontainer{
+    background-color:#F9FAF8;
+    padding:50px;
+    color:white;  
+}
+.background{
+   background-color:#3882F6;
+   padding:30px;
+   border-radius:32px;
+   
+}
+.promotioncontainer{
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+}
+.call{
+    font-size: 24px;
+    font-weight: bolder;
+}
+.secondbutton{
+    border:2px  solid white;
+  
+}
+
+
+
+.footer{
+    background-color: #1F2937;
+    padding:40px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
